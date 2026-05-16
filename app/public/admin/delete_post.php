@@ -55,14 +55,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html lang="sv">
 <head>
     <meta charset="UTF-8">
-    <title>Fel vid radering - Admin</title>
-    <style>
-        body { font-family: sans-serif; line-height: 1.6; padding: 20px; }
-        .error-messages { color: red; border: 1px solid red; padding: 10px; margin-bottom: 15px; }
-        .error-messages ul { list-style: none; padding: 0; }
-        a { color: #007bff; text-decoration: none; }
-    </style>
+    <title>Fel vid radering - Admin</title>    
 </head>
+
 <body>
     <h1>Fel vid radering</h1>
     <?php if (!empty($errors)): ?>

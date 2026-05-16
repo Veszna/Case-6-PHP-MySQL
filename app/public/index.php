@@ -23,23 +23,14 @@ try {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bokmalen</title>
 
+    <link rel="stylesheet" href="assets/css/main.css">
+
     <!-- <p>
         Installationen av applikationen är gjord. Du kan nu registrera dig :)
     </p> -->
 
-    <style>
-        body { font-family: sans-serif; line-height: 1.6; padding: 20px; }
-        .post-summary { border: 1px solid #eee; padding: 15px; margin-bottom: 20px; }
-        .post-summary h2 { margin-top: 0; }
-        .post-meta { font-size: 0.9em; color: #666; margin-bottom: 10px; }
-        .post-image-list { max-width: 150px; max-height: 100px; float: right; margin-left: 15px; }
-        nav { margin-bottom: 20px; background-color: #f8f9fa; padding: 10px; border-radius: 5px; }
-        nav a { margin-right: 15px; text-decoration: none; color: #007bff; }
-        nav a:hover { text-decoration: underline; }
-        .error-message { color: red; border: 1px solid red; padding: 10px; margin-bottom: 20px; }
-        .success-message { color: green; border: 1px solid green; padding: 10px; margin-bottom: 20px; }
-    </style>
 </head>
+
 <body>
     <?php include "includes/nav.php" ?>
 
