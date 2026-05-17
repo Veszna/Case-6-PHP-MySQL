@@ -1,0 +1,26 @@
+@use 'sass:map';
+@use '../abstracts/' as *;
+
+.error-message { 
+    color: red; 
+    border: 1px solid red; 
+    padding: 10px; 
+    margin-bottom: 20px; 
+}
+
+.success-message { 
+    color: green; 
+    border: 1px solid green; 
+    padding: 10px; 
+    margin-bottom: 20px; 
+}
+
+.error-messages ul { 
+    list-style: none; 
+    padding: 0; 
+}
+
+.error-messages { 
+    color: red; 
+    margin-bottom: 15px; 
+}

@@ -1,0 +1,42 @@
+@use 'sass:map';
+@use '../abstracts/' as *;
+
+// .add {
+//   background-color: $font-color;
+//   color: $secondary-color;
+//   border: 2px solid $primary-color;
+//   padding: 5px 10px;
+//   border-radius: 5px;
+//   cursor: pointer;
+//   font-size: rem(14);
+//   margin-top: 20px;
+//   &:hover {
+//     background-color: $pale-pink;
+//   }
+// }
+
+button { 
+    padding: 10px 15px; 
+    background-color: #007bff; 
+    color: white; 
+    border: none; 
+    cursor: pointer; 
+}
+
+button:hover { 
+    background-color: #0056b3; 
+}
+
+.create-link { 
+    display: inline-block; 
+    margin-bottom: 20px; 
+    background-color: #28a745; 
+    color: white; 
+    padding: 10px 15px; 
+    text-decoration: none; 
+    border-radius: 4px; 
+}
+
+.create-link:hover { 
+    background-color: #218838; 
+}

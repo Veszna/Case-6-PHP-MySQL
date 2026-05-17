@@ -149,6 +149,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $post) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Redigera inlägg - Admin</title>
+    <link rel="stylesheet" href="../assets/css/admin.css">
 </head>
 
 <body>
@@ -171,11 +172,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $post) {
             <!-- ... titel och body ... -->
 
             <div class="form-group">
-                <label for="title">Titel:</label>
+                <label for="title">Bokens titel och författare:</label>
                 <input type="text" id="title" name="title" value="<?php echo htmlspecialchars($title); ?>" required>
             </div>
             <div class="form-group">
-                <label for="body">Innehåll:</label>
+                <label for="body">Tankar om boken:</label>
                 <textarea id="body" name="body" required><?php echo htmlspecialchars($body); ?></textarea>
             </div>
             <div class="form-group">

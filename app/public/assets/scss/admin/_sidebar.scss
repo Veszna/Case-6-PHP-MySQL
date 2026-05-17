@@ -1,0 +1,60 @@
+@use 'sass:map';
+@use '../abstracts/' as *; 
+
+/* SIDEBAR */
+// .sidebar { 
+//     width: 250px;
+//     background-color: $nav-color;
+//     padding: $base-padding-margin;
+//     border-radius: $base-border-radius;
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+// }
+   
+//     .logo {
+//         text-align: center;
+//         margin-bottom: 20px;
+//     }
+
+//     .logo img {
+//         width: 80px;
+//     }
+
+//     .menu {
+//         list-style: none;        
+//          text-align: center;
+//     }
+
+//     .menu-title {
+//         background-color: $secondary-color;
+//         margin-top: 20px;
+//         font-weight: bold;
+//         padding: $base-padding-margin * 0.5 0;
+//         border-radius: 5px;
+
+//     }
+
+//     .menu a {
+//         font-size: rem(14);
+//         display: block;
+//         background-color: $light-green;
+//         color: $font-color;
+//         text-decoration: none;
+//         margin: 15px;
+//         padding: $base-padding-margin * 0.5 10px;
+//         border-radius: 5px;
+//         cursor: pointer;
+//         border: 2px solid $primary-color;
+
+
+//         &:hover {
+//             background-color: $pale-pink;
+//         }
+//     }
+    
+//     .active {
+//     background-color: $primary-color !important;
+//     border-radius: 5px;
+//     // border: 1px solid $font-color;
+//     }

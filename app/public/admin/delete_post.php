@@ -55,7 +55,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <html lang="sv">
 <head>
     <meta charset="UTF-8">
-    <title>Fel vid radering - Admin</title>    
+    <title>Fel vid radering - Admin</title> 
+    <link rel="stylesheet" href="../assets/css/admin.css">
 </head>
 
 <body>

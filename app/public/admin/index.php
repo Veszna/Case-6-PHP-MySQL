@@ -46,7 +46,7 @@ try {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Dashboard - Bokmalen</title>
-  <link rel="stylesheet" href="../assets/css/admin.css">
+    <link rel="stylesheet" href="../assets/css/admin.css">
 </head>
 
 <body>
@@ -66,11 +66,11 @@ try {
     <?php elseif (empty($posts)): ?>
         <p>Du har inte skapat några inlägg ännu.</p>
     <?php else: ?>
-        <h2>Dina Inlägg</h2>
+        <h2>Dina böcker</h2>
         <table>
             <thead>
                 <tr>
-                    <th>Titel</th>
+                    <th>Titel och författare</th>
                     <th>Skapad</th>
                     <th>Senast ändrad</th>
                     <th>Åtgärder</th>

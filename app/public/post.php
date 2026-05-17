@@ -29,7 +29,8 @@ if ($post_id === false || $post_id <= 0) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-       <title><?php echo $post ? htmlspecialchars($post['title']) : 'Inlägg'; ?> - Bokmalen</title>
+    <title><?php echo $post ? htmlspecialchars($post['title']) : 'Inlägg'; ?> - Bokmalen</title>
+    <link rel="stylesheet" href="assets/css/main.css">
 </head>
 
 <body>

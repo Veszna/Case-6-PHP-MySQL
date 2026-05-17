@@ -91,8 +91,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skapa nytt inlägg - Admin</title>
+    <link rel="stylesheet" href="../assets/css/admin.css">
 </head>
-
 <body>
     <h1>Skapa nytt bokinlägg</h1>
     <?php if (!empty($errors)): ?>
@@ -110,11 +110,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <form action="create_post.php" method="post" enctype="multipart/form-data">
         <div class="form-group">
-            <label for="title">Titel:</label>
+            <label for="title">Bokens titel och författare:</label>
             <input type="text" id="title" name="title" value="<?php echo htmlspecialchars($title); ?>" required>
         </div>
         <div class="form-group">
-            <label for="body">Innehåll:</label>
+            <label for="body">Tankar om boken:</label>
             <textarea id="body" name="body" required><?php echo htmlspecialchars($body); ?></textarea>
         </div>
         <div class="form-group">

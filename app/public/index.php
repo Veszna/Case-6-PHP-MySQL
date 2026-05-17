@@ -22,13 +22,10 @@ try {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bokmalen</title>
-
     <link rel="stylesheet" href="assets/css/main.css">
-
     <!-- <p>
         Installationen av applikationen är gjord. Du kan nu registrera dig :)
-    </p> -->
-
+    </p> -->    
 </head>
 
 <body>

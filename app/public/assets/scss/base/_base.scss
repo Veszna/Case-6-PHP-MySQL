@@ -1,0 +1,10 @@
+@use 'sass:map';
+@use '../abstracts/' as *;
+
+body { 
+    font-family: sans-serif; 
+    line-height: 1.6; 
+    padding: 20px;
+    margin: 8px;
+    // background-color: #3B2A1F;
+    }

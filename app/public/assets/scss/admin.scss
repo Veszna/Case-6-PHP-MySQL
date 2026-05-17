@@ -1,6 +1,13 @@
 @use 'base/reset';
 @use 'base/typography';
+@use 'base/elements';
 
 @use 'admin/dashboard';
 @use 'admin/sidebar';
 @use 'admin/tables';
+
+@use 'components/forms';
+@use 'components/buttons';
+@use 'components/messages';
+
+@use 'layout/navigation';

@@ -1,0 +1,19 @@
+@use 'sass:map';
+@use '../abstracts/' as *;
+
+nav { 
+    margin-bottom: 20px; 
+    background-color: #f8f9fa; 
+    padding: 10px; 
+    border-radius: 5px; 
+}
+
+nav a { 
+    margin-right: 15px; 
+    text-decoration: none; 
+    color: #007bff; 
+}
+
+nav a:hover { 
+    text-decoration: underline; 
+}

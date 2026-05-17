@@ -1,0 +1,25 @@
+@use 'sass:map';
+@use '../abstracts/' as *;
+
+// @import url('https://fonts.googleapis.com/css2?family=Fleur+De+Leah&display=swap');
+
+
+// .fleur-de-leah-regular {
+//   font-family: "Fleur De Leah", cursive;
+//   font-size: 4.5rem;
+//   font-weight: 400;
+//   font-style: normal;
+  
+//   @include breakpoints(mobile) {
+//        font-size: 3rem;
+//     } 
+// }
+
+a { 
+    color: #007bff; 
+    text-decoration: none; 
+}
+
+ a:hover { 
+    text-decoration: underline; 
+}
