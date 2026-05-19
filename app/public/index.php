@@ -21,7 +21,7 @@ try {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bokmalen</title>
+    <title>Bokmalen - lista</title>
     <link rel="stylesheet" href="assets/css/main.css">
     <!-- <p>
         Installationen av applikationen är gjord. Du kan nu registrera dig :)
@@ -31,7 +31,7 @@ try {
 <body>
     <?php include "includes/nav.php" ?>
 
-    <h1>Välkommen till Bokmalen!</h1>
+    <h2 class="kotta-one-regular">Välkommen till Bokmalen!</h2>
 
     <?php if (isset($_GET['logged_out']) && $_GET['logged_out'] === 'success'): ?>
         <p class="success-message">Du har loggats ut.</p>
@@ -48,7 +48,7 @@ try {
                     <img src="<?php echo htmlspecialchars(BASE_URL . '/' . $post['image_path']); ?>"
                          alt="Inläggsbild" class="post-image-list">
                 <?php endif; ?>
-                <h2><?php echo htmlspecialchars($post['title']); ?></h2>
+                <h2 class="merriweather-sans-h2"><?php echo htmlspecialchars($post['title']); ?></h2>
                 <div class="post-meta">
                     Publicerad: <?php echo date('Y-m-d H:i', strtotime($post['created_at'])); ?>
                     av <?php echo htmlspecialchars($post['username']); ?>

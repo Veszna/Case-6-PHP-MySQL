@@ -10,8 +10,8 @@
 //   width: 30%;
 // }
 
-// @mixin breakpoints($size) {
-//   @media (max-width: map.get($breakpoints, $size)) {
-//     @content;
-//   }
-// }
+@mixin breakpoints($size) {
+  @media (max-width: map.get($breakpoints, $size)) {
+    @content;
+  }
+}

@@ -42,7 +42,7 @@ if ($post_id === false || $post_id <= 0) {
     <?php elseif ($post): ?>
         <!-- annars så visar vi upp -->
         <article class="post-content">
-                <h1><?php echo htmlspecialchars($post['title']); ?></h1>
+                <h2 class="merriweather-sans-h2"><?php echo htmlspecialchars($post['title']); ?></h1>
                 <div class="post-meta">
                     Publicerad: <?php echo date('Y-m-d H:i', strtotime($post['created_at'])); ?>
                     av <?php echo htmlspecialchars($post['username']); ?>

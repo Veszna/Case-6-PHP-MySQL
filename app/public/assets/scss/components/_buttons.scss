@@ -17,8 +17,8 @@
 
 button { 
     padding: 10px 15px; 
-    background-color: #007bff; 
-    color: white; 
+    background-color: #C8A96B; 
+    color: #3B2A1F; 
     border: none; 
     cursor: pointer; 
 }
@@ -39,4 +39,18 @@ button:hover {
 
 .create-link:hover { 
     background-color: #218838; 
+}
+
+.add {
+  background-color:  #C8A96B;
+  color: #3B2A1F;
+//   border: 2px solid $primary-color;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: rem(14);
+  margin-top: 20px;
+//   &:hover {
+//     background-color: $pale-pink;
+//   }
 }

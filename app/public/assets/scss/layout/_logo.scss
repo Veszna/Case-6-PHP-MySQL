@@ -1,0 +1,10 @@
+@use 'sass:map';
+@use '../abstracts/' as *;
+
+#logo img {
+  width: 100%;
+  max-width: 30rem;
+  height: auto;      //Bevarar proportionerna
+  display: block;
+  padding: 1rem 0;  
+}

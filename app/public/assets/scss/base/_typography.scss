@@ -1,19 +1,34 @@
 @use 'sass:map';
 @use '../abstracts/' as *;
 
-// @import url('https://fonts.googleapis.com/css2?family=Fleur+De+Leah&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Kotta+One&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&display=swap');
 
-// .fleur-de-leah-regular {
-//   font-family: "Fleur De Leah", cursive;
-//   font-size: 4.5rem;
-//   font-weight: 400;
-//   font-style: normal;
+.kotta-one-regular {
+  font-family: "Kotta One", serif;
+  font-weight: 400;
+  font-style: normal; 
+  color: #C8A96B;     
+}
+
+h1 {
+  font-size: 7rem;
+
+   @include breakpoints(mobile) {
+       font-size: 4rem;
+    } 
+  }
+
+  h2 {
+  font-size: 4rem;
+
+   @include breakpoints(mobile) {
+       font-size: 2rem;
+    }
+  }
+
   
-//   @include breakpoints(mobile) {
-//        font-size: 3rem;
-//     } 
-// }
 
 a { 
     color: #007bff; 
@@ -22,4 +37,30 @@ a {
 
  a:hover { 
     text-decoration: underline; 
+}
+
+
+.merriweather-sans-p {
+  font-family: "Merriweather Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+//   color: #EDDDBF;
+  font-size: 1rem;
+  padding: 10px;
+}
+
+.merriweather-sans-h2 {
+  font-family: "Merriweather Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  color: #F8F8F8;
+  font-size: 2rem;
+  padding: 10px;
+}
+
+
+p {
+   color: #EDDDBF; 
 }

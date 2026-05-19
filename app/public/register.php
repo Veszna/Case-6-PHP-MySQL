@@ -90,7 +90,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <?php include "includes/nav.php" ?>
 
-    <h1>Registrera nytt konto</h1>
+    <h2 class="kotta-one-regular">Registrera nytt konto</h2>
     <?php if (!empty($errors)): ?>
         <div class="error-messages">
             <strong>Registreringen misslyckades:</strong>

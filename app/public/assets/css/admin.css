@@ -1,7 +1,34 @@
+@import url("https://fonts.googleapis.com/css2?family=Kotta+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&display=swap");
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+.kotta-one-regular {
+  font-family: "Kotta One", serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #C8A96B;
+}
+
+h1 {
+  font-size: 7rem;
+}
+@media (max-width: 480px) {
+  h1 {
+    font-size: 4rem;
+  }
+}
+
+h2 {
+  font-size: 4rem;
+}
+@media (max-width: 480px) {
+  h2 {
+    font-size: 2rem;
+  }
 }
 
 a {
@@ -11,6 +38,29 @@ a {
 
 a:hover {
   text-decoration: underline;
+}
+
+.merriweather-sans-p {
+  font-family: "Merriweather Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 1rem;
+  padding: 10px;
+}
+
+.merriweather-sans-h2 {
+  font-family: "Merriweather Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  color: #F8F8F8;
+  font-size: 2rem;
+  padding: 10px;
+}
+
+p {
+  color: #EDDDBF;
 }
 
 label {
@@ -33,13 +83,135 @@ textarea {
 }
 
 body {
-  font-family: sans-serif;
   line-height: 1.6;
-  padding: 20px;
-  margin: 8px;
 }
 
-/* SIDEBAR */
+.admin-layout {
+  display: flex;
+  height: 100vh;
+}
+@media (max-width: 480px) {
+  .admin-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+.dashboard-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 30px;
+  background-image: url("../images/book_paper.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+}
+
+.sidebar {
+  width: 25%;
+  max-width: 260px;
+  background-color: #3B2A1F;
+  color: white;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-right: 4px solid #291d15;
+}
+
+.dashboard_logo {
+  text-align: center;
+  margin: 20px 0 20px 0;
+}
+
+.dashboard_logo img {
+  width: 9rem;
+}
+
+.menu {
+  list-style: none;
+  text-align: center;
+}
+
+.menu a {
+  font-size: 0.875rem;
+  display: block;
+  background-color: #EDDDBF;
+  text-decoration: none;
+  margin: 15px;
+  padding: 0.2rem 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  border: 2px solid #C8A96B;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+button {
+  padding: 10px 15px;
+  background-color: #C8A96B;
+  color: #3B2A1F;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.create-link {
+  display: inline-block;
+  margin-bottom: 20px;
+  background-color: #28a745;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.create-link:hover {
+  background-color: #218838;
+}
+
+.add {
+  background-color: #C8A96B;
+  color: #3B2A1F;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  margin-top: 20px;
+}
+
+.error-message {
+  color: red;
+  border: 1px solid red;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.success-message {
+  color: green;
+  border: 1px solid green;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+
+.error-messages ul {
+  list-style: none;
+  padding: 0;
+}
+
+.error-messages {
+  color: red;
+  margin-bottom: 15px;
+}
+
 .post-summary {
   border: 1px solid #eee;
   padding: 15px;
@@ -87,60 +259,6 @@ th, td {
 
 th {
   background-color: #f2f2f2;
-}
-
-.form-group {
-  margin-bottom: 15px;
-}
-
-button {
-  padding: 10px 15px;
-  background-color: #007bff;
-  color: white;
-  border: none;
-  cursor: pointer;
-}
-
-button:hover {
-  background-color: #0056b3;
-}
-
-.create-link {
-  display: inline-block;
-  margin-bottom: 20px;
-  background-color: #28a745;
-  color: white;
-  padding: 10px 15px;
-  text-decoration: none;
-  border-radius: 4px;
-}
-
-.create-link:hover {
-  background-color: #218838;
-}
-
-.error-message {
-  color: red;
-  border: 1px solid red;
-  padding: 10px;
-  margin-bottom: 20px;
-}
-
-.success-message {
-  color: green;
-  border: 1px solid green;
-  padding: 10px;
-  margin-bottom: 20px;
-}
-
-.error-messages ul {
-  list-style: none;
-  padding: 0;
-}
-
-.error-messages {
-  color: red;
-  margin-bottom: 15px;
 }
 
 nav {

@@ -94,7 +94,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <link rel="stylesheet" href="../assets/css/admin.css">
 </head>
 <body>
-    <h1>Skapa nytt bokinlägg</h1>
+
+<div class="admin-layout">
+
+  <?php include '../includes/admin-sidebar.php'; ?>
+
+  <main class="dashboard-content">
+    <h2 class="kotta-one-regular">Skapa nytt bokinlägg</h2>
     <?php if (!empty($errors)): ?>
     <div class="error-messages">
         <strong>Inlägget kunde inte sparas:</strong>
@@ -123,5 +129,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </div>
         <button type="submit">Spara inlägg</button>
     </form>
+    </main>
+    </div>
 </body>
 </html>

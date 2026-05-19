@@ -153,7 +153,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $post) {
 </head>
 
 <body>
-    <h1>Redigera bokinlägg</h1>
+
+<div class="admin-layout">
+
+  <?php include '../includes/admin-sidebar.php'; ?>
+
+  <main class="dashboard-content">
+    <h2 class="kotta-one-regular">Redigera bokinlägg</h2>
     <p><a href="index.php">&laquo; Tillbaka till Admin Dashboard</a></p>
 
     <?php if (!empty($errors)): ?>
@@ -197,5 +203,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $post) {
             <button type="submit">Uppdatera inlägg</button>
         </form>
     <?php endif; ?>
+  </main>
+  </div>
 </body>
 </html>

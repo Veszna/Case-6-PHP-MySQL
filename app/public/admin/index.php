@@ -50,10 +50,15 @@ try {
 </head>
 
 <body>
-    <?php include "../includes/nav.php" ?>
+<div class="admin-layout">
 
-    <h1>Bokmalen</h1>
-    <p>Välkommen, <?php echo htmlspecialchars($logged_in_username); ?>!</p>
+    <?php include '../includes/admin-sidebar.php'; ?>
+
+    <main class="dashboard-content">
+   
+
+    <!-- <h1>Bokmalen</h1> -->
+    <h2 class="kotta-one-regular">Välkommen, <?php echo htmlspecialchars($logged_in_username); ?>!</h2>
 
     <a href="create_post.php" class="create-link">Lägg till bok</a>
 
@@ -66,7 +71,7 @@ try {
     <?php elseif (empty($posts)): ?>
         <p>Du har inte skapat några inlägg ännu.</p>
     <?php else: ?>
-        <h2>Dina böcker</h2>
+        <h2 class="merriweather-sans-h2">Dina böcker</h2>
         <table>
             <thead>
                 <tr>
@@ -96,5 +101,7 @@ try {
             </tbody>
         </table>
     <?php endif; ?>
+    </main>
+</div>
 </body>
 </html>

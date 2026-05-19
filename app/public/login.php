@@ -64,20 +64,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Logga in - Bokmalen</title>
-    <!-- <style>
-        body { font-family: sans-serif; line-height: 1.6; padding: 20px; }
-        .form-group { margin-bottom: 15px; }
-        label { display: block; margin-bottom: 5px; }
-        input[type="text"], input[type="email"], input[type="password"] {
-            width: 100%; padding: 8px; border: 1px solid #ccc; box-sizing: border-box;
-        }
-        button { padding: 10px 15px; background-color: #007bff; color: white; border: none; cursor: pointer; }
-        button:hover { background-color: #0056b3; }
-        .error-messages { color: red; margin-bottom: 15px; }
-        .error-messages ul { list-style: none; padding: 0; }
-        .success-message { color: green; margin-bottom: 15px; }
-    </style> -->
-        <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/main.css">
 
 </head>
 
@@ -89,7 +76,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <p class="success-message">Registreringen lyckades! Du kan nu logga in.</p>
     <?php endif; ?>
 
-    <h1>Logga in</h1>    
+    <h2 class="kotta-one-regular">Logga in</h2>    
 
     <?php if (!empty($errors)): ?>
         <div class="error-messages">
