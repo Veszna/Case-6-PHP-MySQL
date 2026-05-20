@@ -3,17 +3,25 @@
 
 nav { 
     margin-bottom: 20px; 
-    background-color: #f8f9fa; 
+    background-color: $background-color; 
     padding: 10px; 
-    border-radius: 5px; 
+    border-radius: 5px;
+    border: 2px solid $border-color;
+    display: flex;
+    justify-content: space-between; 
 }
 
 nav a { 
     margin-right: 15px; 
     text-decoration: none; 
-    color: #007bff; 
+    color: $secondary-color;
+    &:hover { 
+    text-decoration: underline; 
+    }
+    // &.active {
+    //     color: $font-color !important;
+    // }
 }
 
-nav a:hover { 
-    text-decoration: underline; 
-}
+
+

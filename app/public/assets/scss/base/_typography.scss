@@ -9,7 +9,7 @@
   font-family: "Kotta One", serif;
   font-weight: 400;
   font-style: normal; 
-  color: #C8A96B;     
+  color: $secondary-color;     
 }
 
 h1 {
@@ -55,12 +55,12 @@ a {
   font-optical-sizing: auto;
   font-weight: 600;
   font-style: normal;
-  color: #F8F8F8;
+  color: $titles-color;
   font-size: 2rem;
   padding: 10px;
 }
 
 
 p {
-   color: #EDDDBF; 
+   color: $font-color; 
 }

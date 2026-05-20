@@ -5,7 +5,8 @@
 
 label { 
     display: block; 
-    margin-bottom: 5px; 
+    margin-bottom: 5px;
+    color: $titles-color; 
 }
 
 input[type="text"], 
@@ -16,6 +17,7 @@ textarea{
     padding: 8px; 
     border: 1px solid #ccc; 
     box-sizing: border-box;
+    border-radius: 5px;
 }
 
  textarea { min-height: 150px; }

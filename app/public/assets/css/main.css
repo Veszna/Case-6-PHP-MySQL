@@ -12,6 +12,7 @@ body {
   padding: 20px;
   margin: 8px;
   background-color: #3B2A1F;
+  font-family: "Merriweather Sans", sans-serif;
 }
 
 .kotta-one-regular {
@@ -74,6 +75,7 @@ p {
 label {
   display: block;
   margin-bottom: 5px;
+  color: #F8F8F8;
 }
 
 input[type=text],
@@ -84,6 +86,7 @@ textarea {
   padding: 8px;
   border: 1px solid #ccc;
   box-sizing: border-box;
+  border-radius: 5px;
 }
 
 textarea {
@@ -94,37 +97,52 @@ textarea {
 button {
   padding: 10px 15px;
   background-color: #C8A96B;
-  color: #3B2A1F;
+  color: #291d15;
   border: none;
+  border-radius: 5px;
   cursor: pointer;
+  margin: 10px 0 20px 0;
 }
-
 button:hover {
-  background-color: #0056b3;
-}
-
-.create-link {
-  display: inline-block;
-  margin-bottom: 20px;
-  background-color: #28a745;
-  color: white;
-  padding: 10px 15px;
-  text-decoration: none;
-  border-radius: 4px;
-}
-
-.create-link:hover {
-  background-color: #218838;
+  background-color: #EDDDBF;
 }
 
 .add {
-  background-color: #C8A96B;
-  color: #3B2A1F;
+  border: 2px solid #291d15;
   padding: 10px 20px;
-  border-radius: 5px;
-  cursor: pointer;
   font-size: 0.875rem;
+  font-weight: bold;
   margin-top: 20px;
+}
+
+.action-icon {
+  color: #c8a96b;
+  margin-right: 1rem;
+}
+
+.delete-btn {
+  color: #a64646;
+}
+
+.action-icon,
+.delete-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.action-icon:hover,
+.delete-btn:hover {
+  opacity: 0.7;
+}
+
+.action-icons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
 }
 
 .error-message {
@@ -195,13 +213,18 @@ table {
 }
 
 th, td {
-  border: 1px solid #ddd;
+  border: 2px solid #291d15;
   padding: 8px;
   text-align: left;
 }
 
 th {
-  background-color: #f2f2f2;
+  background-color: #3B2A1F;
+  color: #F8F8F8;
+}
+
+td {
+  color: #EDDDBF;
 }
 
 main {
@@ -214,17 +237,19 @@ main {
 
 nav {
   margin-bottom: 20px;
-  background-color: #f8f9fa;
+  background-color: #264333;
   padding: 10px;
   border-radius: 5px;
+  border: 2px solid #291d15;
+  display: flex;
+  justify-content: space-between;
 }
 
 nav a {
   margin-right: 15px;
   text-decoration: none;
-  color: #007bff;
+  color: #C8A96B;
 }
-
 nav a:hover {
   text-decoration: underline;
 }

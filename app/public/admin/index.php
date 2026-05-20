@@ -47,6 +47,7 @@ try {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Admin Dashboard - Bokmalen</title>
     <link rel="stylesheet" href="../assets/css/admin.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
@@ -60,7 +61,7 @@ try {
     <!-- <h1>Bokmalen</h1> -->
     <h2 class="kotta-one-regular">Välkommen, <?php echo htmlspecialchars($logged_in_username); ?>!</h2>
 
-    <a href="create_post.php" class="create-link">Lägg till bok</a>
+    <!-- <a href="create_post.php" class="create-link">Lägg till bok</a> -->
 
     <?php if ($success_message): ?>
         <p class="success-message"><?php echo htmlspecialchars($success_message); ?></p>
@@ -88,13 +89,18 @@ try {
                         <td><?php echo date('Y-m-d H:i', strtotime($post['created_at'])); ?></td>
                         <td><?php echo date('Y-m-d H:i', strtotime($post['updated_at'])); ?></td>
                         <td>
-                            <a href="../post.php?id=<?php echo $post['id']; ?>" target="_blank">Visa</a>
-                            <a href="edit_post.php?id=<?php echo $post['id']; ?>">Redigera</a>
+                            <div class="action-icons">
+                            <a href="../post.php?id=<?= $post['id']; ?>" class="action-icon" title="Visa">
+                            <i class="fa-solid fa-eye"></i></a>
+                            <a href="edit_post.php?id=<?= $post['id']; ?>" class="action-icon" title="Redigera">
+                            <i class="fa-solid fa-pen-to-square"></i></a>
                             <form action="delete_post.php" method="post" style="display: inline;"
                                  onsubmit="return confirm('Är du säker på att du vill radera detta inlägg?');">
                                 <input type="hidden" name="post_id" value="<?php echo $post['id']; ?>">
-                                <button type="submit" style="background-color: #dc3545; color: white; border: none; padding: 3px 8px; cursor: pointer;">Radera</button>
+                                <button type="submit" class="delete-btn" title="Radera">
+                                <i class="fa-solid fa-trash"></i></button>
                             </form>
+                            </div>
                         </td>
                     </tr>
                 <?php endforeach; ?>

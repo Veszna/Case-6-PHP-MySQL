@@ -2,15 +2,19 @@
 @use '../abstracts/' as *; 
 
 .sidebar {
-    width: 25%;
+    width: 100%;
     max-width: 260px;
-    background-color: #3B2A1F;
-    color: white;
+    background-color: $primary-color;
+    // color: white;
     padding: 2rem;
     display: flex;
     flex-direction: column;
     align-items: center;
-    border-right: 4px solid #291d15;
+    border-right: 4px solid $border-color;
+      @include breakpoints(mobile) {
+       border-right: none; 
+       max-width: none;     
+    }
 }
 
 .dashboard_logo {
@@ -19,7 +23,7 @@
     }
 
     .dashboard_logo img {
-        width: 9rem;
+        width: 11rem;
     }
 
 .menu {
@@ -30,24 +34,22 @@
 .menu a {
     font-size: rem(14);
     display: block;
-    background-color: #EDDDBF;
-    // color: $font-color;
+    background-color: $font-color;
+    color: $border-color;
     text-decoration: none;
     margin: 15px;
     padding: $base-padding-margin * 0.2 10px;
     border-radius: 5px;
     cursor: pointer;
-    border: 2px solid #C8A96B;
+    border: 2px solid $secondary-color;
+     &:hover {
+        background-color: $secondary-color;
+     }
+     &.active {
+    background-color: $titles-color !important;
+    border-radius: 5px;
+    // border: 2px solid $font-color;
+    }
 }
-
-
-//         &:hover {
-//             background-color: $pale-pink;
-//         }
-//     }
     
-    // .active {
-    // background-color: $primary-color !important;
-    // border-radius: 5px;
-    // // border: 1px solid $font-color;
-    // }
+  

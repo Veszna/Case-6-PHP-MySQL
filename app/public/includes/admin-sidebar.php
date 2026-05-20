@@ -4,10 +4,11 @@
     </div>
 
    <ul class="menu">                
-        <li><a href="#" class="btn active">Dashboard</a></li>
-        <li><a href="#" class="btn">Boklista</a></li>               
-        <li><a href="#" class="btn">Logga ut</a></li>
+        <li><a href="../admin/index.php" class="btn active">Mina böcker</a></li>
+        <li><a href="../index.php" class="btn">Boklista</a></li>               
+        <li><a href="../logout.php" class="btn">Logga ut</a></li>
     </ul>            
 
-    <button class="add">Lägg till bok</button>
+    <a href = "create_post.php"><button class="add">Lägg till bok</button></a>
 </aside>
+

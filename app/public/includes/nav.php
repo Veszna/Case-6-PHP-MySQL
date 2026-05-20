@@ -1,8 +1,8 @@
 <!-- navigering mellan olika filer / sidor -->
 <nav>
-    <a href="/">Hem</a>
+    <a href="/">Boklista</a>
     <?php if (isset($_SESSION['user_id'])): ?>
-        <a href="admin/index.php">Admin Dashboard</a>
+        <a href="admin/index.php">Mina böcker</a>
         <a href="logout.php">Logga ut (<?php echo htmlspecialchars($_SESSION['username']); ?>)</a>
     <?php else: ?>
         <a href="login.php">Logga in</a>
