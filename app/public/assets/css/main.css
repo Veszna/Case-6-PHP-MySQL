@@ -33,10 +33,16 @@ h1 {
 
 h2 {
   font-size: 4rem;
+  padding: 10px 0 10px 0;
+}
+@media (max-width: 855px) {
+  h2 {
+    font-size: 3rem;
+  }
 }
 @media (max-width: 480px) {
   h2 {
-    font-size: 2rem;
+    font-size: 2.3rem;
   }
 }
 
@@ -54,6 +60,7 @@ a:hover {
   font-optical-sizing: auto;
   font-weight: 600;
   font-style: normal;
+  color: #EDDDBF;
   font-size: 1rem;
   padding: 10px;
 }
@@ -63,19 +70,24 @@ a:hover {
   font-optical-sizing: auto;
   font-weight: 600;
   font-style: normal;
-  color: #F8F8F8;
+  color: #EEE7DC;
   font-size: 2rem;
-  padding: 10px;
+  padding: 0 10px 10px 10px;
 }
 
-p {
+.text-content {
+  color: #EDDDBF;
+  padding: 10px 0 10px 0;
+}
+
+.account {
   color: #EDDDBF;
 }
 
 label {
   display: block;
   margin-bottom: 5px;
-  color: #F8F8F8;
+  color: #EEE7DC;
 }
 
 input[type=text],
@@ -90,10 +102,69 @@ textarea {
 }
 
 textarea {
-  min-height: 150px;
+  min-height: 120px;
 }
 
-/* CARDS */
+input#image {
+  color: #C8A96B;
+}
+
+.post-container {
+  max-width: 800px;
+  padding: 30px;
+  margin: 0 auto;
+  margin-top: 30px;
+  background-image: url("../images/book_paper.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: 2px solid #291d15;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.post-summary {
+  border: 1px solid #eee;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #C8A96B;
+}
+
+.post-summary h2 {
+  margin-top: 0;
+}
+
+.post-meta {
+  font-size: 0.9em;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.post-image-list {
+  max-width: 150px;
+  max-height: 100px;
+  float: right;
+  margin-left: 15px;
+}
+
+.post-content {
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+.post-image-full {
+  max-height: 300px;
+  padding: 10px;
+  margin-bottom: 20px;
+  display: block;
+  margin: 0 auto;
+}
+
+.list-container {
+  margin: 0 auto;
+  width: 100%;
+  max-width: 800px;
+}
+
 button {
   padding: 10px 15px;
   background-color: #C8A96B;
@@ -173,41 +244,19 @@ button:hover {
   margin-bottom: 15px;
 }
 
-.post-summary {
-  border: 1px solid #eee;
-  padding: 15px;
-  margin-bottom: 20px;
+.edit-post-form {
+  width: 100%;
+  max-width: 600px;
 }
 
-.post-summary h2 {
-  margin-top: 0;
-}
-
-.post-meta {
-  font-size: 0.9em;
-  color: #666;
-  margin-bottom: 10px;
-}
-
-.post-image-list {
-  max-width: 150px;
-  max-height: 100px;
-  float: right;
-  margin-left: 15px;
-}
-
-.post-content {
-  margin-top: 20px;
-}
-
-.post-image-full {
-  max-width: 100%;
-  height: auto;
-  margin-bottom: 20px;
+.form-container {
+  max-width: 800px;
+  margin: 0 auto;
+  margin-top: 30px;
 }
 
 table {
-  width: 100%;
+  max-width: 800px;
   border-collapse: collapse;
   margin-top: 20px;
 }
@@ -220,7 +269,7 @@ th, td {
 
 th {
   background-color: #3B2A1F;
-  color: #F8F8F8;
+  color: #EEE7DC;
 }
 
 td {
@@ -243,6 +292,8 @@ nav {
   border: 2px solid #291d15;
   display: flex;
   justify-content: space-between;
+  max-width: 800px;
+  margin: 0 auto;
 }
 
 nav a {

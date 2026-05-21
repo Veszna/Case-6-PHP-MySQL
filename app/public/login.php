@@ -75,8 +75,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <?php if ($registration_success): ?>
         <p class="success-message">Registreringen lyckades! Du kan nu logga in.</p>
     <?php endif; ?>
-
-    <h2 class="kotta-one-regular">Logga in</h2>    
+     
+    <div class="form-container">
+    <h2 class="kotta-one-regular">Logga in</h2> 
 
     <?php if (!empty($errors)): ?>
         <div class="error-messages">
@@ -88,7 +89,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </ul>
         </div>
     <?php endif; ?>
-
+ 
     <form action="login.php" method="post">
         <div class="form-group">
             <label for="username">Användarnamn:</label>
@@ -101,6 +102,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <button type="submit">Logga in</button>
     </form>
 
-    <p>Har du inget konto? <a href="register.php">Registrera dig här</a>.</p>
+    <p class="account">Har du inget konto? <a href="register.php">Registrera dig här</a>.</p>
+    </div>
 </body>
 </html>

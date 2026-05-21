@@ -8,7 +8,9 @@ nav {
     border-radius: 5px;
     border: 2px solid $border-color;
     display: flex;
-    justify-content: space-between; 
+    justify-content: space-between;
+    max-width: 800px; 
+    margin: 0 auto;
 }
 
 nav a { 

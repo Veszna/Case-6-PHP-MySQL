@@ -31,6 +31,7 @@ try {
 <body>
     <?php include "includes/nav.php" ?>
 
+    <div class="list-container">
     <h2 class="kotta-one-regular">Välkommen till Bokmalen!</h2>
 
     <?php if (isset($_GET['logged_out']) && $_GET['logged_out'] === 'success'): ?>
@@ -53,7 +54,7 @@ try {
                     Publicerad: <?php echo date('Y-m-d H:i', strtotime($post['created_at'])); ?>
                     av <?php echo htmlspecialchars($post['username']); ?>
                 </div>
-                <p>
+                <p class="text-content">
                     <?php
                     $summary = htmlspecialchars($post['body']);
                     if (strlen($summary) > 200) {
@@ -67,5 +68,6 @@ try {
             </article>
         <?php endforeach; ?>
     <?php endif; ?>
+    </div>
 </body>
 </html>

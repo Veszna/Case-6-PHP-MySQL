@@ -41,6 +41,7 @@ if ($post_id === false || $post_id <= 0) {
         <p class="error-message"><?php echo htmlspecialchars($fetch_error); ?></p>
     <?php elseif ($post): ?>
         <!-- annars så visar vi upp -->
+         <div class="post-container">
         <article class="post-content">
                 <h2 class="merriweather-sans-h2"><?php echo htmlspecialchars($post['title']); ?></h1>
                 <div class="post-meta">
@@ -54,9 +55,10 @@ if ($post_id === false || $post_id <= 0) {
                     <img src="<?php echo htmlspecialchars(BASE_URL . '/' . $post['image_path']); ?>"
                         alt="<?php echo htmlspecialchars($post['title']); ?>" class="post-image-full">
              <?php endif; ?>
-             <div><?php echo nl2br(htmlspecialchars($post['body'])); ?></div>
+             <div class="text-content"><?php echo nl2br(htmlspecialchars($post['body'])); ?></div>
         </article>
         <p><a href="index.php">&laquo; Tillbaka till alla inlägg</a></p>
+        </div>
     <?php endif; ?>
 </body>
 </html>

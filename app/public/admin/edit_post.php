@@ -160,8 +160,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $post) {
 
   <main class="dashboard-content">
     <h2 class="kotta-one-regular">Redigera bokinlägg</h2>
-    <p><a href="index.php">&laquo; Tillbaka till Admin Dashboard</a></p>
-
+   
     <?php if (!empty($errors)): ?>
         <div class="error-messages">
             <strong>Inlägget kunde inte uppdateras:</strong>
@@ -174,7 +173,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $post) {
     <?php endif; ?>
 
     <?php if ($post): ?>
-        <form action="edit_post.php?id=<?php echo $post_id; ?>" method="post" enctype="multipart/form-data">
+        <form action="edit_post.php?id=<?php echo $post_id; ?>" method="post" enctype="multipart/form-data" class="edit-post-form">
             <!-- ... titel och body ... -->
 
             <div class="form-group">
@@ -189,7 +188,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $post) {
                 <label>Nuvarande Bild:</label>
                 <?php if ($current_image_path): ?>
                     <div style="margin: 10px 0;">
-                        <img src="<?php echo htmlspecialchars(BASE_URL . '/' . $current_image_path); ?>" alt="Nuvarande bild" style="max-width: 200px;">
+                        <img src="<?php echo htmlspecialchars(BASE_URL . '/' . $current_image_path); ?>" alt="Nuvarande bild" style="max-width: 150px;">
                     </div>
                     <label><input type="checkbox" name="delete_image" value="1"> Ta bort nuvarande bild</label>
                 <?php else: ?>

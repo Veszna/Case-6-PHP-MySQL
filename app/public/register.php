@@ -90,7 +90,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <?php include "includes/nav.php" ?>
 
+    <div class="form-container">
     <h2 class="kotta-one-regular">Registrera nytt konto</h2>
+
     <?php if (!empty($errors)): ?>
         <div class="error-messages">
             <strong>Registreringen misslyckades:</strong>
@@ -101,6 +103,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             </ul>
         </div>
     <?php endif; ?>
+
     <form action="register.php" method="post">
         <div class="form-group">
             <label for="username">Användarnamn:</label>
@@ -121,6 +124,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <button type="submit">Registrera</button>
     </form>
 
-    <p>Har du redan ett konto? <a href="login.php">Logga in här</a>.</p>
+    <p class="account">Har du redan ett konto? <a href="login.php">Logga in här</a>.</p>
+    </div>
 </body>
 </html>

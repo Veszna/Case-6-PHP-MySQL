@@ -45,11 +45,12 @@
      &:hover {
         background-color: $secondary-color;
      }
-     &.active {
-    background-color: $titles-color !important;
-    border-radius: 5px;
-    // border: 2px solid $font-color;
-    }
+    //  &.active {
+    // background-color: $background-color !important;
+    // border-radius: 5px;
+    // border: 1px solid $font-color;
+    // color: $font-color;
+    // }
 }
     
   

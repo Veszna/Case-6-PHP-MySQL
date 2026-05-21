@@ -112,8 +112,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </div>
     <?php endif; ?>
 
-    <p><a href="index.php">&laquo;Tillbaka till Admin Dashboard</a></p>
-
     <form action="create_post.php" method="post" enctype="multipart/form-data">
         <div class="form-group">
             <label for="title">Bokens titel och författare:</label>

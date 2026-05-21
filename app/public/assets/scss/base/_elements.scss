@@ -17,7 +17,13 @@ textarea{
     padding: 8px; 
     border: 1px solid #ccc; 
     box-sizing: border-box;
-    border-radius: 5px;
+    border-radius: 5px;    
 }
 
- textarea { min-height: 150px; }
+ textarea { 
+    min-height: 120px;
+ }
+
+ input#image {
+    color: $secondary-color;
+ }
