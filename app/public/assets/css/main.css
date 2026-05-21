@@ -135,7 +135,7 @@ input#image {
 
 .post-meta {
   font-size: 0.9em;
-  color: #666;
+  color: #707070;
   margin-bottom: 10px;
 }
 
@@ -217,15 +217,15 @@ button:hover {
 }
 
 .error-message {
-  color: red;
-  border: 1px solid red;
+  color: #a64646;
+  border: 1px solid #a64646;
   padding: 10px;
   margin-bottom: 20px;
 }
 
 .success-message {
-  color: green;
-  border: 1px solid green;
+  color: #8dc781;
+  border: 1px solid #8dc781;
   padding: 10px;
   margin-bottom: 20px;
 }
@@ -236,7 +236,7 @@ button:hover {
 }
 
 .error-messages {
-  color: red;
+  color: #a64646;
   margin-bottom: 15px;
 }
 
@@ -244,7 +244,7 @@ button:hover {
   margin-bottom: 15px;
 }
 
-.edit-post-form {
+.edit-post-form, .create-post-form {
   width: 100%;
   max-width: 600px;
 }

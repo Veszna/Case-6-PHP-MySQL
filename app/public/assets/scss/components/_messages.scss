@@ -2,15 +2,15 @@
 @use '../abstracts/' as *;
 
 .error-message { 
-    color: red; 
-    border: 1px solid red; 
+    color: $danger-color; 
+    border: 1px solid $danger-color; 
     padding: 10px; 
     margin-bottom: 20px; 
 }
 
 .success-message { 
-    color: green; 
-    border: 1px solid green; 
+    color: $success-color; 
+    border: 1px solid $success-color; 
     padding: 10px; 
     margin-bottom: 20px; 
 }
@@ -21,6 +21,6 @@
 }
 
 .error-messages { 
-    color: red; 
+    color: $danger-color; 
     margin-bottom: 15px; 
 }

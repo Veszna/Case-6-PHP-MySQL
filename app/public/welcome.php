@@ -11,7 +11,7 @@
 <main>
     <h1 class="kotta-one-regular">Bokmalen</h1>
 
-    <p class="merriweather-sans-p">Välkommen till din personliga bokcirkel</p>
+    <p class="merriweather-sans-p">Välkommen till din bokcirkel</p>
 
     <div id="logo">
         <a href="login.php" target="_blank">

@@ -112,7 +112,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     </div>
     <?php endif; ?>
 
-    <form action="create_post.php" method="post" enctype="multipart/form-data">
+    <form action="create_post.php" method="post" enctype="multipart/form-data" class="create-post-form">
         <div class="form-group">
             <label for="title">Bokens titel och författare:</label>
             <input type="text" id="title" name="title" value="<?php echo htmlspecialchars($title); ?>" required>
