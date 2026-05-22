@@ -62,6 +62,21 @@ class Post
         return $stmt->fetchAll();
     }
 
+     public function showPostsByUser(int $userId): array
+    {
+        $stmt = $this->pdo->prepare(
+            "SELECT posts.*, users.username
+             FROM posts
+             JOIN users ON posts.user_id = users.id
+             WHERE posts.user_id = :user_id
+             ORDER BY created_at DESC"
+        );
+        $stmt->bindValue(':user_id', $userId, PDO::PARAM_INT);
+        $stmt->execute();
+
+        return $stmt->fetchAll();
+    }
+
     public function updateOne(int $id, int $userId, string $book, string $review, ?string $imagePath): bool
     {
         $stmt = $this->pdo->prepare(
