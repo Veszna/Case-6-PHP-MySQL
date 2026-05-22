@@ -18,22 +18,22 @@ $post_model = new Post(connect_db()); // själva kopplingen till DB för att kun
 
 // Variabler för formuläret
 $errors = [];
-$title = '';
-$body = '';
+$book = '';
+$review = '';
 
 // ta emot data från formuläret
 // dvs. undersöka om requesten är POST
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $title = trim($_POST['title'] ?? '');
-    $body = trim($_POST['body'] ?? '');
+    $book = trim($_POST['book'] ?? '');
+    $review = trim($_POST['review'] ?? '');
     $image = $_FILES['image'] ?? null;
     $image_path = null;
 
-    // validera så att title och body ej är tomma
-    if (empty($title)) {
+    // validera så att book och review ej är tomma
+    if (empty($book)) {
         $errors[] = 'Titel är obligatoriskt.';
     }
-    if (empty($body)) {
+    if (empty($review)) {
         $errors[] = 'Innehåll är obligatoriskt.';
     }
 
@@ -62,11 +62,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $errors[] = 'Ett fel uppstod vid bilduppladdning. Felkod: ' . $image['error'];
     }
 
-    // Om både title och body är ok så skapa en ny post med $post_model
+    // Om både book och review är ok så skapa en ny post med $post_model
     if (empty($errors)) {
         try {
             // skapa en post
-            $post_model->create($logged_in_user_id, $title, $body, $image_path);
+            $post_model->create($logged_in_user_id, $book, $review, $image_path);
             // omdirigera till admin/index.php och lägg till created=success
             header('Location: index.php?created=success');
             exit;
@@ -114,12 +114,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
     <form action="create_post.php" method="post" enctype="multipart/form-data" class="create-post-form">
         <div class="form-group">
-            <label for="title">Bokens titel och författare:</label>
-            <input type="text" id="title" name="title" value="<?php echo htmlspecialchars($title); ?>" required>
+            <label for="book">Bokens titel och författare:</label>
+            <input type="text" id="book" name="book" value="<?php echo htmlspecialchars($book); ?>" required>
         </div>
         <div class="form-group">
-            <label for="body">Tankar om boken:</label>
-            <textarea id="body" name="body" required><?php echo htmlspecialchars($body); ?></textarea>
+            <label for="review">Tankar om boken:</label>
+            <textarea id="review" name="review" required><?php echo htmlspecialchars($review); ?></textarea>
         </div>
         <div class="form-group">
             <label for="image">Bild (valfritt, max 7 MB, JPG/PNG/GIF):</label>

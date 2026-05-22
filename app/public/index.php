@@ -49,14 +49,14 @@ try {
                     <img src="<?php echo htmlspecialchars(BASE_URL . '/' . $post['image_path']); ?>"
                          alt="Inläggsbild" class="post-image-list">
                 <?php endif; ?>
-                <h2 class="merriweather-sans-h2"><?php echo htmlspecialchars($post['title']); ?></h2>
+                <h2 class="merriweather-sans-h2"><?php echo htmlspecialchars($post['book']); ?></h2>
                 <div class="post-meta">
                     Publicerad: <?php echo date('Y-m-d H:i', strtotime($post['created_at'])); ?>
                     av <?php echo htmlspecialchars($post['username']); ?>
                 </div>
                 <p class="text-content">
                     <?php
-                    $summary = htmlspecialchars($post['body']);
+                    $summary = htmlspecialchars($post['review']);
                     if (strlen($summary) > 200) {
                         $summary = substr($summary, 0, 200) . '...';
                     }

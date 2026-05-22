@@ -31,8 +31,8 @@ if (!$stmt) {
 $sql = "CREATE TABLE IF NOT EXISTS posts (
     id INT AUTO_INCREMENT PRIMARY KEY,
     user_id INT NOT NULL,             -- Vem som skrev inlägget
-    title VARCHAR(255) NOT NULL,      -- Inläggets titel
-    body TEXT NOT NULL,               -- Innehållet i inlägget
+    book VARCHAR(255) NOT NULL,      -- Inläggets titel
+    review TEXT NOT NULL,               -- Innehållet i inlägget
     image_path VARCHAR(255) NULL,     -- Sökväg till uppladdad bild (valfritt)
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP, -- När inlägget senast ändrades

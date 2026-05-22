@@ -85,7 +85,7 @@ try {
             <tbody>
                 <?php foreach ($posts as $post): ?>
                     <tr>
-                        <td><?php echo htmlspecialchars($post['title']); ?></td>
+                        <td><?php echo htmlspecialchars($post['book']); ?></td>
                         <td><?php echo date('Y-m-d H:i', strtotime($post['created_at'])); ?></td>
                         <td><?php echo date('Y-m-d H:i', strtotime($post['updated_at'])); ?></td>
                         <td>

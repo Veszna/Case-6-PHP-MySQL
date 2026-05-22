@@ -7,16 +7,16 @@ class Post
     {
     }
 
-    public function create(int $userId, string $title, string $body, ?string $imagePath): int
+    public function create(int $userId, string $book, string $review, ?string $imagePath): int
     {
         $stmt = $this->pdo->prepare(
-            "INSERT INTO posts (user_id, title, body, image_path)
-             VALUES (:user_id, :title, :body, :image_path)"
+            "INSERT INTO posts (user_id, book, review, image_path)
+             VALUES (:user_id, :book, :review, :image_path)"
         );
 
         $stmt->bindValue(':user_id', $userId, PDO::PARAM_INT);
-        $stmt->bindValue(':title', $title);
-        $stmt->bindValue(':body', $body);
+        $stmt->bindValue(':book', $book);
+        $stmt->bindValue(':review', $review);
         $stmt->bindValue(':image_path', $imagePath, $imagePath === null ? PDO::PARAM_NULL : PDO::PARAM_STR);
         $stmt->execute();
 
@@ -51,7 +51,7 @@ class Post
     public function showAllByUser(int $userId): array
     {
         $stmt = $this->pdo->prepare(
-            "SELECT id, title, created_at, updated_at
+            "SELECT id, book, created_at, updated_at
              FROM posts
              WHERE user_id = :user_id
              ORDER BY created_at DESC"
@@ -62,16 +62,16 @@ class Post
         return $stmt->fetchAll();
     }
 
-    public function updateOne(int $id, int $userId, string $title, string $body, ?string $imagePath): bool
+    public function updateOne(int $id, int $userId, string $book, string $review, ?string $imagePath): bool
     {
         $stmt = $this->pdo->prepare(
             "UPDATE posts
-             SET title = :title, body = :body, image_path = :image_path
+             SET book = :book, review = :review, image_path = :image_path
              WHERE id = :id AND user_id = :user_id"
         );
 
-        $stmt->bindValue(':title', $title);
-        $stmt->bindValue(':body', $body);
+        $stmt->bindValue(':book', $book);
+        $stmt->bindValue(':review', $review);
         $stmt->bindValue(':image_path', $imagePath, $imagePath === null ? PDO::PARAM_NULL : PDO::PARAM_STR);
         $stmt->bindValue(':id', $id, PDO::PARAM_INT);
         $stmt->bindValue(':user_id', $userId, PDO::PARAM_INT);

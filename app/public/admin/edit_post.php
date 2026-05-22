@@ -19,8 +19,8 @@ $errors = [];
 $post_id = filter_input(INPUT_GET, 'id', FILTER_VALIDATE_INT); // vilken post ska uppdateras? 
 $post = null;
 // variabler som vi ska plocka ut från post efter att den har hämtats från DB
-$title = '';
-$body = '';
+$book = '';
+$review = '';
 $current_image_path = null;
 
 if ($post_id === false || $post_id <= 0) {
@@ -39,8 +39,8 @@ if ($post_id === false || $post_id <= 0) {
             $errors[] = "Du har inte behörighet att redigera detta inlägg.";
             $post = null;
         } else {
-            $title = $post['title'];
-            $body = $post['body'];
+            $book = $post['book'];
+            $review = $post['review'];
             $current_image_path = $post['image_path'];
         }
     } catch (PDOException $e) {
@@ -53,8 +53,8 @@ if ($post_id === false || $post_id <= 0) {
 // hantera en förfrågan från formuläret
 // dvs. undersöka om requesten är post
 if ($_SERVER['REQUEST_METHOD'] === 'POST' && $post) {
-    $new_title = trim($_POST['title'] ?? '');
-    $new_body = trim($_POST['body'] ?? '');
+    $new_book = trim($_POST['book'] ?? '');
+    $new_review = trim($_POST['review'] ?? '');
     $new_image_path = $current_image_path;
     $image_uploaded = false;  // Används vid städning om databasen misslyckas
 
@@ -107,10 +107,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $post) {
     }
 
     // validera att datan är rimlig
-    if (empty($new_title)) {
+    if (empty($new_book)) {
         $errors[] = 'Titel är obligatoriskt.';
     }
-    if (empty($new_body)) {
+    if (empty($new_review)) {
         $errors[] = 'Innehåll är obligatoriskt.';
     }
 
@@ -120,8 +120,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $post) {
             $post_model = new Post(connect_db());
             $updated_succesfully = $post_model->updateOne($post_id,
                                                           $logged_in_user_id, 
-                                                          $new_title, 
-                                                          $new_body, 
+                                                          $new_book, 
+                                                          $new_review, 
                                                           $new_image_path);
             
                 if ($updated_succesfully) {
@@ -174,15 +174,15 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && $post) {
 
     <?php if ($post): ?>
         <form action="edit_post.php?id=<?php echo $post_id; ?>" method="post" enctype="multipart/form-data" class="edit-post-form">
-            <!-- ... titel och body ... -->
+            <!-- ... titel och review ... -->
 
             <div class="form-group">
-                <label for="title">Bokens titel och författare:</label>
-                <input type="text" id="title" name="title" value="<?php echo htmlspecialchars($title); ?>" required>
+                <label for="book">Bokens titel och författare:</label>
+                <input type="text" id="book" name="book" value="<?php echo htmlspecialchars($book); ?>" required>
             </div>
             <div class="form-group">
-                <label for="body">Tankar om boken:</label>
-                <textarea id="body" name="body" required><?php echo htmlspecialchars($body); ?></textarea>
+                <label for="review">Tankar om boken:</label>
+                <textarea id="review" name="review" required><?php echo htmlspecialchars($review); ?></textarea>
             </div>
             <div class="form-group">
                 <label>Nuvarande Bild:</label>

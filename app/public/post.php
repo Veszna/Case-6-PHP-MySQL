@@ -29,7 +29,7 @@ if ($post_id === false || $post_id <= 0) {
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $post ? htmlspecialchars($post['title']) : 'Inlägg'; ?> - Bokmalen</title>
+    <title><?php echo $post ? htmlspecialchars($post['book']) : 'Inlägg'; ?> - Bokmalen</title>
     <link rel="stylesheet" href="assets/css/main.css">
 </head>
 
@@ -43,7 +43,7 @@ if ($post_id === false || $post_id <= 0) {
         <!-- annars så visar vi upp -->
          <div class="post-container">
         <article class="post-content">
-                <h2 class="merriweather-sans-h2"><?php echo htmlspecialchars($post['title']); ?></h1>
+                <h2 class="merriweather-sans-h2"><?php echo htmlspecialchars($post['book']); ?></h1>
                 <div class="post-meta">
                     Publicerad: <?php echo date('Y-m-d H:i', strtotime($post['created_at'])); ?>
                     av <?php echo htmlspecialchars($post['username']); ?>
@@ -53,9 +53,9 @@ if ($post_id === false || $post_id <= 0) {
                 </div>
                 <?php if (!empty($post['image_path'])): ?>
                     <img src="<?php echo htmlspecialchars(BASE_URL . '/' . $post['image_path']); ?>"
-                        alt="<?php echo htmlspecialchars($post['title']); ?>" class="post-image-full">
+                        alt="<?php echo htmlspecialchars($post['book']); ?>" class="post-image-full">
              <?php endif; ?>
-             <div class="text-content"><?php echo nl2br(htmlspecialchars($post['body'])); ?></div>
+             <div class="text-content"><?php echo nl2br(htmlspecialchars($post['review'])); ?></div>
         </article>
         <p><a href="index.php">&laquo; Tillbaka till alla inlägg</a></p>
         </div>
