@@ -12,6 +12,11 @@
   font-style: normal;
   color: #C8A96B;
 }
+@media (max-width: 480px) {
+  .kotta-one-regular {
+    text-align: center;
+  }
+}
 
 h1 {
   font-size: 7rem;
@@ -33,7 +38,7 @@ h2 {
 }
 @media (max-width: 480px) {
   h2 {
-    font-size: 2.3rem;
+    font-size: 2.3125rem;
   }
 }
 
@@ -102,7 +107,7 @@ textarea {
 }
 
 textarea {
-  min-height: 120px;
+  min-height: 7.5rem;
 }
 
 input#image {
@@ -141,9 +146,9 @@ body {
 
 .sidebar {
   width: 100%;
-  max-width: 260px;
+  max-width: 16.25rem;
   background-color: #3B2A1F;
-  padding: 2rem;
+  padding: 32px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -152,7 +157,9 @@ body {
 @media (max-width: 480px) {
   .sidebar {
     border-right: none;
+    border-bottom: 4px solid #291d15;
     max-width: none;
+    padding: 10px;
   }
 }
 
@@ -160,14 +167,31 @@ body {
   text-align: center;
   margin: 20px 0 20px 0;
 }
+@media (max-width: 480px) {
+  .dashboard_logo {
+    margin: 0;
+  }
+}
 
 .dashboard_logo img {
   width: 11rem;
+}
+@media (max-width: 480px) {
+  .dashboard_logo img {
+    width: 22rem;
+  }
 }
 
 .menu {
   list-style: none;
   text-align: center;
+}
+@media (max-width: 480px) {
+  .menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  }
 }
 
 .menu a {
@@ -176,14 +200,19 @@ body {
   background-color: #EDDDBF;
   color: #291d15;
   text-decoration: none;
-  margin: 15px;
-  padding: 0.2rem 10px;
+  margin: 25px 15px;
+  padding: 3px 10px;
   border-radius: 5px;
   cursor: pointer;
   border: 2px solid #C8A96B;
 }
 .menu a:hover {
   background-color: #C8A96B;
+}
+@media (max-width: 480px) {
+  .menu a {
+    margin: 10px 15px;
+  }
 }
 
 .form-group {
@@ -221,10 +250,15 @@ button:hover {
   font-weight: bold;
   margin-top: 20px;
 }
+@media (max-width: 480px) {
+  .add {
+    margin: 15px 0 10px 0;
+  }
+}
 
 .action-icon {
   color: #c8a96b;
-  margin-right: 1rem;
+  margin-right: 16px;
 }
 
 .delete-btn {

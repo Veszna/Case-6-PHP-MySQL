@@ -3,8 +3,8 @@
 
 #logo img {
   width: 100%;
-  max-width: 30rem;
+  max-width: rem(480);
   height: auto;      //Bevarar proportionerna
   display: block;
-  padding: 1rem 0;  
+  padding: 16px 0;    
 }

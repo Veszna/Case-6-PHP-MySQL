@@ -61,8 +61,6 @@ try {
     <!-- <h1>Bokmalen</h1> -->
     <h2 class="kotta-one-regular">Välkommen, <?php echo htmlspecialchars($logged_in_username); ?>!</h2>
 
-    <!-- <a href="create_post.php" class="create-link">Lägg till bok</a> -->
-
     <?php if ($success_message): ?>
         <p class="success-message"><?php echo htmlspecialchars($success_message); ?></p>
     <?php endif; ?>
@@ -73,6 +71,7 @@ try {
         <p>Du har inte skapat några inlägg ännu.</p>
     <?php else: ?>
         <h2 class="merriweather-sans-h2">Dina böcker</h2>
+        <a href = "create_post.php"><button class="add">Lägg till bok</button></a>
         <table>
             <thead>
                 <tr>

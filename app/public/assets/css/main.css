@@ -21,6 +21,11 @@ body {
   font-style: normal;
   color: #C8A96B;
 }
+@media (max-width: 480px) {
+  .kotta-one-regular {
+    text-align: center;
+  }
+}
 
 h1 {
   font-size: 7rem;
@@ -42,7 +47,7 @@ h2 {
 }
 @media (max-width: 480px) {
   h2 {
-    font-size: 2.3rem;
+    font-size: 2.3125rem;
   }
 }
 
@@ -111,7 +116,7 @@ textarea {
 }
 
 textarea {
-  min-height: 120px;
+  min-height: 7.5rem;
 }
 
 input#image {
@@ -194,10 +199,15 @@ button:hover {
   font-weight: bold;
   margin-top: 20px;
 }
+@media (max-width: 480px) {
+  .add {
+    margin: 15px 0 10px 0;
+  }
+}
 
 .action-icon {
   color: #c8a96b;
-  margin-right: 1rem;
+  margin-right: 16px;
 }
 
 .delete-btn {
@@ -319,5 +329,5 @@ nav a:hover {
   max-width: 30rem;
   height: auto;
   display: block;
-  padding: 1rem 0;
+  padding: 16px 0;
 }/*# sourceMappingURL=main.css.map */

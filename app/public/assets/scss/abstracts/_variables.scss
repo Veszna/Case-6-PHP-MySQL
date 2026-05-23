@@ -1,13 +1,3 @@
-// $colors: (
-//   primary: #D5CDCA,
-//   light: #FAF3F3,
-//   nav: #DCDEDC,
-//   font: #3A7155,
-//   black: #000000,
-//   light-green: #cfe3b4
-//   pale-pink: #EFAB9F;
-// );
-
 // Colors
 $primary-color: #3B2A1F;
 $secondary-color: #C8A96B;
@@ -19,9 +9,6 @@ $border-color: #291d15;
 $danger-color: #a64646;
 $success-color: #8dc781;
 
-// Typography
-// $base_font: 'Inter', sans-serif;
-// $special_font: 'Fleur De Leah', cursive;
 
 $font-sizes: (
   small: 0.875rem,
@@ -30,19 +17,9 @@ $font-sizes: (
   xlarge: 2rem
 );
 
-// Design and spacing
-$base-padding-margin: 1rem;
-$base-border-radius: 10px;
-
 // Breakpoints
 $breakpoints: (
   mobile: 480px,
   tablet: 855px,
   desktop: 1024px
 );
-
-// $status-colors: (
-//   beskäras: #c153c5,
-//   vattnas: #1a71b8,
-//   gödslas: #d88643
-// );

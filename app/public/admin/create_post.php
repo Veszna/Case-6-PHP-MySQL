@@ -92,6 +92,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Skapa nytt inlägg - Admin</title>
     <link rel="stylesheet" href="../assets/css/admin.css">
+
+    <!-- TinyMCE via CDN -->
+    <!-- <script src="https://jsdelivr.net" referrerpolicy="origin"></script>
+    <script>
+      tinymce.init({
+        selector: '#review', // Matchar id på din textarea
+        plugins: 'lists link image', // Lägger till funktioner för listor, länkar och bilder
+        toolbar: 'undo redo | formatselect | bold italic | alignleft aligncenter alignright | numlist bullist | link image'
+      });
+    </script> -->
 </head>
 <body>
 

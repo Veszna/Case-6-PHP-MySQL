@@ -1,15 +1,6 @@
 @use "sass:map";
 @use "variables" as *;
 
-
-// @mixin card {
-//   background-color: $secondary-color;  
-//   padding: 1rem;
-//   border-radius: $base-border-radius;
-//   min-width: 200px;
-//   width: 30%;
-// }
-
 @mixin breakpoints($size) {
   @media (max-width: map.get($breakpoints, $size)) {
     @content;
