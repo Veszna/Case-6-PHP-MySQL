@@ -4,7 +4,7 @@
     </div>
    
     <ul class="menu">
-        <li><a href="../index.php" class="btn">Boklista</a></li> 
+        <li><a href="../library.php" class="btn">Boklista</a></li> 
         <li><a href="../admin/index.php">Mina böcker</a></li>              
         <li><a href="../logout.php" class="btn">Logga ut</a></li>
     </ul>          

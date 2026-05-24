@@ -46,7 +46,7 @@ if ($post_id === false || $post_id <= 0) {
                 <h2 class="merriweather-sans-h2"><?php echo htmlspecialchars($post['book']); ?></h1>
                 <div class="post-meta">
                     Publicerad: <?php echo date('Y-m-d H:i', strtotime($post['created_at'])); ?>
-                    av <a href="index.php?user=<?= $post['user_id']; ?>"><?php echo htmlspecialchars($post['username']); ?></a>
+                    av <a href="library.php?user=<?= $post['user_id']; ?>"><?php echo htmlspecialchars($post['username']); ?></a>
                     <?php if ($post['created_at'] !== $post['updated_at']): ?>
                         (Senast ändrad: <?php echo date('Y-m-d H:i', strtotime($post['updated_at'])); ?>)
                     <?php endif; ?>
@@ -57,7 +57,7 @@ if ($post_id === false || $post_id <= 0) {
              <?php endif; ?>
              <div class="text-content"><?php echo nl2br(htmlspecialchars($post['review'])); ?></div>
         </article>
-        <p><a href="index.php">&laquo; Tillbaka till alla inlägg</a></p>
+        <p><a href="library.php">&laquo; Tillbaka till alla inlägg</a></p>
         </div>
     <?php endif; ?>
 </body>
