@@ -1,1 +1,119 @@
-Bokmalen
+# Bokmalen
+
+En fullstack-applikation byggd i vanilla PHP där användare kan skapa och dela boktankar kring böcker de läst.
+
+Projektet innehåller:
+- registrering och login
+- skapa, redigera och radera bokinlägg
+- användarfiltrering av boktankar
+- separat adminpanel
+- responsiv design med scss
+
+![Startsidan](app/public/assets/readme-images/home_page.png "Bokmalens startsida")
+
+---
+
+## Installation
+
+1. Ladda ner eller klona projektet från GitHub
+2. Starta Docker Desktop
+3. Öppna projektet i VS Code
+4. Öppna terminalen och kör: docker compose up
+5. Öppna därefter i webbläsaren: http://localhost:8050
+I webbläsaren bör du nu se "Bokmalen - välkommen till din bokcirkel"
+6. Installera databastabeller genom att gå till: http://localhost:8050/_setup.php
+
+---
+
+## phpMyAdmin
+
+Databasen kan visas i phpMyAdmin via: http://localhost:8051
+
+Logga in med:
+server: mysql
+Användarnamn: db_user
+Lösenord: db_password
+
+I phpMyAdmin kan du nu se den databas som finns: `db_template`
+
+---
+
+## Funktioner
+
+- Skapa konto
+- Logga in och logga ut
+- Skriva boktankar
+- Redigera boktankar
+- Radera boktankar
+- Filtrera boktankar per användare
+
+![Admin Dashboard ](app/public/assets/readme-images/dashboard.png "Användarens dashboardsida")
+---
+
+## Tekniker
+
+- PHP
+- PDP
+- MySQL
+- HTML
+- SCSS
+- Docker
+
+
+---
+
+Informationen ovan (portar, variabler) baseras på filen `docker-compose.yml`
+
+---
+
+## Miljövariabler
+
+Instruktion om hur man använder filen '.env'
+Gör en kopia på filen '.env-example' och namnge den till '.env'
+Här lägger du in de uppgifter som gäller för din miljö, exempelvis känslig data som namn på databas, rättigheter till databas osv.
+
+Filen '.env' ska inte versionshanteras normalt. Det kan man lösa genom att skapa en fil med namnet '.gitignore'.
+
+I filen '.gitignore' kan man peka ut både filer och mappar för att det inte ska finnas på GitHub.
+
+---
+
+## Installation av tabeller i databas
+
+För att applikationen ska kunna köras som det är tänkt så ska följande tabeller finnas
+
+Tabellen users
+
+```sql
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    password_hash VARCHAR(255) NOT NULL, -- Lagrar hashat lösenord
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+```
+
+Tabellen posts
+
+```sql
+CREATE TABLE posts (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT NOT NULL,             -- Vem som skrev inlägget
+    book VARCHAR(255) NOT NULL,      -- Inläggets titel
+    review TEXT NOT NULL,               -- Innehållet i inlägget
+    image_path VARCHAR(255) NULL,     -- Sökväg till uppladdad bild (valfritt)
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP, -- När inlägget senast ändrades
+    FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE -- Koppling till users. Om användaren raderas, raderas även hens inlägg.
+);
+```
+
+---
+
+![Boklista](app/public/assets/readme-images/library.png "Den publika boklistan med användarnas publicerade bokinlägg")
+
+Möjliga vidareutvecklingar:
+- snyggare URLs med .htaccess
+- publicering på webbhotell
+- sökfunktion

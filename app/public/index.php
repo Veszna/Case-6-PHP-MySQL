@@ -15,7 +15,7 @@
 
     <div id="logo">
         <a href="login.php" target="_blank">
-        <img src="assets/images/logo.png" alt="logo"></a>
+        <img src="assets/images/logo.png" alt="logo" title="Klicka för att logga in"></a>
     </div>
 </main>
     
