@@ -13,6 +13,6 @@ if (ini_get("session.use_cookies")) {
 }
 
 session_destroy(); //tar bort sessions-ID från webläsaren
-header('Location: welcome.php?logged_out=success');
+header('Location: index.php?logged_out=success');
 exit;
 ?>

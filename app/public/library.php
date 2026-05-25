@@ -7,6 +7,7 @@ require_once "includes/Post.php";
 $posts = [];
 $fetch_error = null;
 
+// Lagt in filtrering  för att visa inlägg av en viss user från boklistan
 try {
     $post_model = new Post(connect_db());
     if (isset($_GET['user'])) {
