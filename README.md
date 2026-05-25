@@ -11,6 +11,16 @@ Projektet innehåller:
 
 ![Startsidan](app/public/assets/readme-images/home_page.png "Bokmalens startsida")
 
+## Tankar bakom Bokmalen och designidé
+
+Bokmalen skapades som en plats för personliga boktankar snarare än traditionella recensioner. Tanken är att användare ska kunna dela känslor, reflektioner och associationer kring böcker de läst.
+
+Bokmalen som appnamn känns rätt i sammanhanget och jag valde att göra en app med böcker som tema, eftersom jag själv älskar böcker och har behov av att skriva ner de tankar som uppstår av att ha läst en bok.
+
+Designen inspireras av äldre bibliotek och gamla böcker, med mörka bruna toner och guldiga detaljer för att skapa en varm och litterär känsla. Adminpanelen skiljer sig från den publika delen framförallt genom att ha en sidebar med logotypen högst upp.
+
+Logotypen började som en handritad skiss och vidareutvecklades sedan med hjälp av AI till en färdig logotyp för projektet (ev. ska jag rita den utefter skissen i ett ritprogram istället). Den sammanfattar idén kring läsaren som en bokmal samt läsning av böcker och med en ring runt om som både antyder en bokring där man delar med sig av lästa böcker och som återger känslan av böckernas magiska värld.
+
 ---
 
 ## Installation
