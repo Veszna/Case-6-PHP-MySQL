@@ -17,7 +17,7 @@ Bokmalen skapades som en plats för personliga boktankar snarare än traditionel
 
 Bokmalen som appnamn känns rätt i sammanhanget och jag valde att göra en app med böcker som tema, eftersom jag själv älskar böcker och har behov av att skriva ner de tankar som uppstår av att ha läst en bok.
 
-Designen inspireras av äldre bibliotek och gamla böcker, med mörka bruna toner och guldiga detaljer för att skapa en varm och litterär känsla. Adminpanelen skiljer sig från den publika delen framförallt genom att ha en sidebar med logotypen högst upp.
+Designen inspireras av äldre bibliotek och gamla böcker, med mörka bruna toner och guldiga detaljer för att skapa en varm och litterär känsla. Den mörkgröna färgen är inspirerad av de klassiska gröna lampskärmarna på skrivbordslampor i gamla bibliotek. Adminpanelen skiljer sig från den publika delen framförallt genom att ha en sidebar med logotypen högst upp.
 
 Logotypen började som en handritad skiss och vidareutvecklades sedan med hjälp av AI till en färdig logotyp för projektet (ev. ska jag rita den utefter skissen i ett ritprogram istället). Den sammanfattar idén kring läsaren som en bokmal samt läsning av böcker och med en ring runt om som både antyder en bokring där man delar med sig av lästa böcker och som återger känslan av böckernas magiska värld.
 
@@ -40,9 +40,9 @@ I webbläsaren bör du nu se "Bokmalen - välkommen till din bokcirkel"
 Databasen kan visas i phpMyAdmin via: http://localhost:8051
 
 Logga in med:
-server: mysql
-Användarnamn: db_user
-Lösenord: db_password
+- server: mysql
+- Användarnamn: db_user
+- Lösenord: db_password
 
 I phpMyAdmin kan du nu se den databas som finns: `db_template`
 
@@ -78,8 +78,10 @@ Informationen ovan (portar, variabler) baseras på filen `docker-compose.yml`
 
 ## Miljövariabler
 
-Instruktion om hur man använder filen '.env'
+Instruktion om hur man använder filen '.env':
+
 Gör en kopia på filen '.env-example' och namnge den till '.env'
+
 Här lägger du in de uppgifter som gäller för din miljö, exempelvis känslig data som namn på databas, rättigheter till databas osv.
 
 Filen '.env' ska inte versionshanteras normalt. Det kan man lösa genom att skapa en fil med namnet '.gitignore'.
