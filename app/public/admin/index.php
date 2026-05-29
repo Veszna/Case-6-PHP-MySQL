@@ -65,13 +65,14 @@ try {
         <p class="success-message"><?php echo htmlspecialchars($success_message); ?></p>
     <?php endif; ?>
 
+        <h2 class="merriweather-sans-h2">Dina böcker</h2>
+        <a href = "create_post.php"><button class="add">Lägg till bok</button></a>
+
     <?php if ($fetch_error): ?>
         <p class="error-message"><?php echo htmlspecialchars($fetch_error); ?></p>
     <?php elseif (empty($posts)): ?>
         <p>Du har inte skapat några inlägg ännu.</p>
-    <?php else: ?>
-        <h2 class="merriweather-sans-h2">Dina böcker</h2>
-        <a href = "create_post.php"><button class="add">Lägg till bok</button></a>
+    <?php else: ?>        
         <table>
             <thead>
                 <tr>

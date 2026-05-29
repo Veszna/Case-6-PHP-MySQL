@@ -28,10 +28,12 @@ Logotypen började som en handritad skiss och vidareutvecklades sedan med hjälp
 1. Ladda ner eller klona projektet från GitHub
 2. Starta Docker Desktop
 3. Öppna projektet i VS Code
-4. Öppna terminalen och kör: docker compose up
-5. Öppna därefter i webbläsaren: http://localhost:8050
+4. Gör en kopia på filen '.env-example' och namnge den till '.env'
+(se vidare instruktioner under Miljövariabler nedan)
+5. Öppna terminalen och kör: docker compose up
+6. Öppna därefter i webbläsaren: http://localhost:8050
 I webbläsaren bör du nu se "Bokmalen - välkommen till din bokcirkel"
-6. Installera databastabeller genom att gå till: http://localhost:8050/_setup.php
+7. Installera databastabeller genom att gå till: http://localhost:8050/_setup.php
 
 ---
 

@@ -21,7 +21,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
      // Validering
     if (empty($username)) {
-        $errors[] = 'Användarnamn är obligatoriskt.';
+    $errors[] = 'Användarnamn är obligatoriskt.';
+    } elseif (strlen($username) < 3 || strlen($username) > 50) {
+        $errors[] = 'Användarnamnet måste vara mellan 3 och 50 tecken.';
+    } elseif (!preg_match('/^[a-zA-Z0-9_\-]+$/', $username)) {
+    $errors[] = 'Användarnamnet får endast innehålla bokstäver, siffror, bindestreck och understreck.';
     }
     if (empty($email)) {
         $errors[] = 'E-post är obligatoriskt.';
