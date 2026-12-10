@@ -6,8 +6,6 @@ require_once 'includes/functions.php';
 
 $pdo = connect_db();
 
-print_r($pdo);
-
 // Tabellen users
 
 // sql fråga för att skapa tabellen users

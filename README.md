@@ -42,9 +42,9 @@ I webbläsaren bör du nu se "Bokmalen - välkommen till din bokcirkel"
 Databasen kan visas i phpMyAdmin via: http://localhost:8051
 
 Logga in med:
-- server: mysql
-- Användarnamn: db_user
-- Lösenord: db_password
+- Server: mysql
+- Användarnamn: det värde du angett för MYSQL_USER i .env
+- Lösenord: det värde du angett för MYSQL_PASSWORD i .env
 
 I phpMyAdmin kan du nu se den databas som finns: `db_template`
 
@@ -65,7 +65,7 @@ I phpMyAdmin kan du nu se den databas som finns: `db_template`
 ## Tekniker
 
 - PHP
-- PDP
+- PDO
 - MySQL
 - HTML
 - SCSS
@@ -86,9 +86,13 @@ Gör en kopia på filen '.env-example' och namnge den till '.env'
 
 Här lägger du in de uppgifter som gäller för din miljö, exempelvis känslig data som namn på databas, rättigheter till databas osv.
 
-Filen '.env' ska inte versionshanteras normalt. Det kan man lösa genom att skapa en fil med namnet '.gitignore'.
+Filen '.env' innehåller lokala miljövariabler och ska inte versionshanteras.
 
-I filen '.gitignore' kan man peka ut både filer och mappar för att det inte ska finnas på GitHub.
+Detta säkerställs genom att '.env' finns angiven i projektets '.gitignore'.
+
+Filen '.env-example' innehåller exempelvärden och versionshanteras så att andra kan använda den som mall när de skapar sin egen '.env'.
+
+Filen '.env-example' innehåller inte några riktiga lösenord.
 
 ---
 
@@ -131,3 +135,16 @@ Möjliga vidareutvecklingar:
 - snyggare URLs med .htaccess
 - publicering på webbhotell
 - sökfunktion
+
+## Stänga ner projektet
+
+Om projektet startats med `docker compose up` kan
+containrarna stoppas genom att trycka `Ctrl + C` i terminalen.
+
+Om projektet startats i bakgrunden med `docker compose up -d`
+stoppas det med kommandot:
+
+`docker compose down`
+
+Databasen sparas i en Docker-volym och finns kvar
+nästa gång projektet startas.
